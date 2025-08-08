@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vault Keeper</title>
+    <link rel="stylesheet" href="styles.css">
+
+    <script src="scripts/savemanager.js"></script>
+    <script src="scripts/constants.js"></script>
+    <script src="scripts/resources.js" defer></script>
+    <script src="scripts/managers.js"></script>
+    <script src="scripts/rooms.js"></script>
+    <script src="scripts/utilities.js"></script>
+    <script src="scripts/main.js" defer></script>
+</head>
+<body id="main-body">
+    <div id="gt_datacontainer">
+        <pre id="gt_gametime" title="Time">Game time: 00:00:00</pre>
+        <pre id="gt_inventory" class="inventory-item" hidden><b>Inventory</b></pre>
+        <pre id="gt_rockcount" class="inventory-item" title="Rock count"></pre>
+        <pre id="gt_stonecount" class="inventory-item" title="Stone count"></pre>
+        <pre id="gt_marblecount" class="inventory-item" title="Marble count"></pre>
+        <pre id="gt_pebblecount" class="inventory-item" title="Pebble count"></pre>
+    </div>
+
+    <div id="gt_world">
+        <div id="gt_mountainbottom">
+
+            <div id="gt_vaultgrid"> </div>
+        </div>
+    </div>
+
+    <fieldset id="gt_roommodal">
+        <legend id="gt_roommodal_title">Test</legend>
+        <span id="gt_roommodal_close"><b>X</b></span>
+        <p id="gt_roommodal_desc"></p>
+    </fieldset>
+</body>
+</html>
